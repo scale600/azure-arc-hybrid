@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T07:32:39Z",
+  "generatedAt": "2026-12-15T09:51:04Z",
   "machines": [
     {
       "name": "vm-01",
-      "status": "Disconnected",
+      "status": "Expired",
       "location": "koreacentral",
       "os": "Ubuntu 22.04 LTS",
       "kernel": "5.15.0-191-generic",
@@ -13,7 +13,7 @@
     },
     {
       "name": "vm-02",
-      "status": "Disconnected",
+      "status": "Expired",
       "location": "koreacentral",
       "os": "Ubuntu 22.04 LTS",
       "kernel": "5.15.0-191-generic",
